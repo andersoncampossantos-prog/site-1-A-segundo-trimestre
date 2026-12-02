@@ -8,7 +8,7 @@
         <style>
             header{
                 background-color: #480E0E;
-                color: #C99DFF;
+                color: #ca9eff;
                 text-align: center;
                 max-width: 5200px;
                 margin: 0 auto;
@@ -18,8 +18,8 @@
             }
 
             main{
-                background-color: bisque;
-                color: blueviolet;
+                background-color: #480E0E;;
+                color: #ca9eff;;
                 text-align: center;
                 max-width: 5200px;
                 margin: 0 auto;
@@ -29,8 +29,8 @@
             }
 
             main {
-                background-color: bisque;
-                color: blueviolet;
+                background-color: #480E0E;
+                color: #ca9eff;;
                 text-align: center;
                 max-width: 5200px;
                 margin: 0 auto;
@@ -56,7 +56,7 @@
 
     <body>
         <header>
-            <h1>suplementos alpha sigma</h1>
+            <h1>Suplementos Alpha Sigma</h1>
             <p>Bem vindo(a) ao melhor site de suplementos</p>
         </header>
         
@@ -77,21 +77,25 @@
                 <div>
                     <h2>Alpha sigma</h2>
                     <p>O simbolo de força e motivação para suplementos</p><p>por:</p>
-                    <button>❤️</button>
-                <button>💪</button>
+                    <button>❤️<span>0</span></button>
+                <button>💪<span>0</span></button>
                 </div>
             </article>
         </main>
 
     </body>
+
    <script>
-         const botao = document.querySelector("button")
-         botao.addEventListener("click", botaoClicadp)
-         function bptapClicado() {
-            console.log("fui clicado");
-            let texto = botao.querySelector("span")
-            texto.textContent++;
-         }
-        }};
+         const botoes = document.querySelectorAll("main button");
+         botoes.forEach(function (botao){
+            botao.addEventListener ("click", botaoClicado);
+
+            function botaoClicado (){
+                console.log("fui clicado");
+                let texto = botao.querySelector("span");
+                texto.textContent++;
+            
+            }});
    </script>
+
 </html>
